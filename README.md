@@ -2,11 +2,11 @@
 
 # Muktesh Adusumilli
 
-### Application Security & Risk Leader · Security Tester · Builder
+### Application, Cloud & AI Security Leader · Security Tester · Builder
 
 I turn security findings into measurable risk reduction.
 
-With 17+ years across application security, vulnerability management, cloud, and technology leadership, I work where **hands-on testing**, **secure engineering**, and **business risk** meet.
+With 17+ years across **Information Security**, **Application Security**, **Cloud Security**, **AI Security**, and **Vulnerability Management**, I work where hands-on testing, secure engineering, and business risk meet.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muktesh_Adusumilli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muktesh-adusumilli)
 [![GitHub](https://img.shields.io/badge/GitHub-MUKTESH324-181717?style=for-the-badge&logo=github)](https://github.com/MUKTESH324)
@@ -16,20 +16,22 @@ With 17+ years across application security, vulnerability management, cloud, and
 ## `whoami`
 
 ```text
-Focus      Application Security · Offensive Security · Risk Management
+Focus      Application Security · Cloud Security · AI Security
+Core       Information Security · Vulnerability Management · Offensive Security
 Approach   Test deeply · Prioritize clearly · Remediate sustainably
 Strength   Translating technical exposure into business decisions
-Location   San Antonio, Texas, USA
+Location   Texas, USA
 ```
 
 ## What I work on
 
-- **Application security:** threat modeling, secure SDLC, SAST, SCA, DAST, and manual security testing
-- **Offensive security:** penetration testing, attack-path validation, and evidence-driven findings
-- **Vulnerability management:** prioritization, remediation governance, metrics, and executive reporting
-- **Cloud & platform security:** practical controls for AWS and modern engineering environments
-- **Security leadership:** building programs, mentoring teams, and aligning security with delivery
-- **Emerging research:** MCP security, OAuth proxy attack surfaces, and AI-enabled application risk
+- **Information Security:** building practical, risk-aligned security programs and governance
+- **Application Security:** threat modeling, secure SDLC, SAST, SCA, DAST, and manual security testing
+- **Cloud Security:** securing AWS and modern cloud platforms, architectures, identities, and workloads
+- **AI Security:** evaluating AI-enabled applications, MCP ecosystems, model integrations, and emerging attack surfaces
+- **Vulnerability Management:** prioritization, remediation governance, metrics, executive reporting, and sustainable risk reduction
+- **Offensive Security:** penetration testing, attack-path validation, and evidence-driven findings
+- **Security Leadership:** building programs, mentoring teams, and aligning security with delivery
 
 ## Field credentials
 
@@ -45,7 +47,7 @@ $ method="research + validate + communicate"
 $ status="building in public"
 ```
 
-I am developing practical security research and reusable guidance around application security, GitHub/CIS compliance, MCP ecosystems, OAuth flows, and AI security.
+I am developing practical security research and reusable guidance around information security, application security, cloud security, AI security, vulnerability management, GitHub/CIS compliance, MCP ecosystems, and OAuth flows.
 
 ## Principles I test by
 
@@ -57,6 +59,6 @@ I am developing practical security research and reusable guidance around applica
 
 ## Let's connect
 
-I enjoy collaborating on application security programs, offensive-security research, vulnerability reduction, cloud security, and mentoring the next generation of defenders.
+I enjoy collaborating on information security, application security, cloud and AI security, vulnerability reduction, offensive-security research, and mentoring the next generation of defenders.
 
 **[Connect with me on LinkedIn →](https://www.linkedin.com/in/muktesh-adusumilli)**

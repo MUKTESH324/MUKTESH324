@@ -59,15 +59,9 @@ I am developing practical security research and reusable guidance around informa
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MUKTESH324&show_icons=true&count_private=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img align="left" alt="Muktesh's GitHub stats" width="49%" src="https://github-readme-stats.vercel.app/api?username=MUKTESH324&show_icons=true&count_private=true&theme=default&hide_border=true&include_all_commits=true" />
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=github-dark-blue&hide_border=true" />
-  <img align="right" alt="Muktesh's GitHub streak" width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=default&hide_border=true" />
+  <img alt="Muktesh's GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=default&hide_border=true" />
 </picture>
-
-<br clear="both"/>
 
 ## Principles I test by
 

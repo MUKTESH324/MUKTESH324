@@ -35,7 +35,14 @@ Location   Texas, USA
 
 ## Field credentials
 
-`OSCP` · `CISM` · `CRISC` · `AAISM` · `AWS Solutions Architect – Professional` · `PMP` · `CEH` · `CSM`
+![OSCP](https://img.shields.io/badge/OSCP-000000?style=flat-square)
+![CISM](https://img.shields.io/badge/CISM-C8102E?style=flat-square)
+![CRISC](https://img.shields.io/badge/CRISC-1F4E79?style=flat-square)
+![AAISM](https://img.shields.io/badge/AAISM-2E7D32?style=flat-square)
+![AWS SA Professional](https://img.shields.io/badge/AWS_SA_Professional-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![PMP](https://img.shields.io/badge/PMP-6A1B9A?style=flat-square)
+![CEH](https://img.shields.io/badge/CEH-CC0000?style=flat-square)
+![CSM](https://img.shields.io/badge/CSM-00838F?style=flat-square)
 
 > Certifications open the door. Curiosity, disciplined testing, and clear communication create the impact.
 
@@ -48,6 +55,19 @@ $ status="building in public"
 ```
 
 I am developing practical security research and reusable guidance around information security, application security, cloud security, AI security, vulnerability management, GitHub/CIS compliance, MCP ecosystems, and OAuth flows.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MUKTESH324&show_icons=true&count_private=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img align="left" alt="Muktesh's GitHub stats" width="49%" src="https://github-readme-stats.vercel.app/api?username=MUKTESH324&show_icons=true&count_private=true&theme=default&hide_border=true&include_all_commits=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=github-dark-blue&hide_border=true" />
+  <img align="right" alt="Muktesh's GitHub streak" width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=default&hide_border=true" />
+</picture>
+
+<br clear="both"/>
 
 ## Principles I test by
 

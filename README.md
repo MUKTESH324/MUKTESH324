@@ -10,7 +10,7 @@
 
 I turn security findings into measurable risk reduction.
 
-With 17+ years across **Information Security**, **Application Security**, **Cloud Security**, **AI Security**, and **Vulnerability Management**, I work where hands-on testing, secure engineering, and business risk meet.
+Across **Information Security**, **Application Security**, **Cloud Security**, **AI Security**, and **Vulnerability Management**, I work where hands-on testing, secure engineering, and business risk meet.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muktesh_Adusumilli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muktesh-adusumilli)
 [![GitHub](https://img.shields.io/badge/GitHub-MUKTESH324-181717?style=for-the-badge&logo=github)](https://github.com/MUKTESH324)

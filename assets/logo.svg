@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Muktesh Adusumilli logo: an all-seeing eye inside a hexagon">
+  <title>Muktesh Adusumilli — all-seeing eye logo</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#7c4dff"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#8ff8ff"/>
+      <stop offset="0.45" stop-color="#00b8d4"/>
+      <stop offset="1" stop-color="#3b1a9e"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00e5ff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="eyeClip">
+      <path d="M70 200 Q200 102 330 200 Q200 298 70 200 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Hexagon body -->
+  <polygon points="200,28 348,114 348,286 200,372 52,286 52,114" fill="#0d1117" stroke="url(#edge)" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="200,58 318,126 318,274 200,342 82,274 82,126" fill="none" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Network nodes on the hexagon vertices -->
+  <g fill="#00e5ff">
+    <circle cx="200" cy="28" r="7"/>
+    <circle cx="348" cy="114" r="7"/>
+    <circle cx="348" cy="286" r="7"/>
+    <circle cx="200" cy="372" r="7"/>
+    <circle cx="52" cy="286" r="7"/>
+    <circle cx="52" cy="114" r="7"/>
+  </g>
+
+  <!-- Eye -->
+  <path d="M70 200 Q200 102 330 200 Q200 298 70 200 Z" fill="#e8fbff" stroke="#00e5ff" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Iris -->
+  <circle cx="200" cy="200" r="48" fill="url(#iris)"/>
+
+  <!-- Iris rays -->
+  <g stroke="#0d1117" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round">
+    <line x1="200" y1="158" x2="200" y2="172"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(30 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(60 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(90 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(120 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(150 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(180 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(210 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(240 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(270 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(300 200 200)"/>
+    <line x1="200" y1="158" x2="200" y2="172" transform="rotate(330 200 200)"/>
+  </g>
+
+  <!-- Pupil with highlight -->
+  <circle cx="200" cy="200" r="22" fill="#0d1117"/>
+  <circle cx="208" cy="191" r="6" fill="#ffffff" fill-opacity="0.9"/>
+
+  <!-- Scanning beam, clipped to the eye -->
+  <rect x="60" y="150" width="280" height="14" fill="url(#scan)" clip-path="url(#eyeClip)">
+    <animate attributeName="y" values="148;236;148" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

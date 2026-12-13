@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="140" src="assets/logo.svg" alt="Muktesh Adusumilli logo: an all-seeing eye inside a hexagon" />
+</p>
+
 <img align="right" width="210" src="https://avatars.githubusercontent.com/u/56274758?v=4" alt="Muktesh Adusumilli" />
 
 # Muktesh Adusumilli

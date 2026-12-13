@@ -10,7 +10,7 @@
 
 <p align="center">
   <b>Application · Cloud · AI Security Leader</b> &nbsp;·&nbsp; Security Tester &nbsp;·&nbsp; Builder &nbsp;·&nbsp; Mentor<br/>
-  <sub>📍 Texas, USA</sub>
+  <sub>📍 USA</sub>
 </p>
 
 <p align="center">
@@ -60,6 +60,7 @@ Built around a hard authorization gate and a strict scope allowlist on every req
 ![CRISC](https://img.shields.io/badge/CRISC-1F4E79?style=flat-square)
 ![AAISM](https://img.shields.io/badge/AAISM-2E7D32?style=flat-square)
 ![AWS SA Professional](https://img.shields.io/badge/AWS_SA_Professional-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS Security Specialty](https://img.shields.io/badge/AWS_Security_Specialty-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![PMP](https://img.shields.io/badge/PMP-6A1B9A?style=flat-square)
 ![CEH](https://img.shields.io/badge/CEH-CC0000?style=flat-square)
 ![CSM](https://img.shields.io/badge/CSM-00838F?style=flat-square)
@@ -76,15 +77,6 @@ $ status      # building in public 🚀
 ```
 
 I'm developing practical security research and reusable guidance on information security, application security, cloud security, AI security, vulnerability management, GitHub/CIS compliance, MCP ecosystems, and OAuth flows.
-
-## 📈 Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=github-dark-blue&hide_border=true" />
-    <img alt="Muktesh's GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=MUKTESH324&theme=default&hide_border=true" />
-  </picture>
-</p>
 
 ## 🧭 My security mindset
 

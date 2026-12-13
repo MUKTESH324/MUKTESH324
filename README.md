@@ -34,9 +34,9 @@ I get genuinely excited when a weak assumption turns into a **proven attack path
 
 ## 🧪 Featured project: Panoptes
 
-> An AI-assisted web vulnerability scanner built for **authorized** security testing.
+> An AI-assisted vulnerability scanner for **web apps and APIs**, built for **authorized** security testing.
 
-Panoptes crawls a target, runs a plugin suite of non-destructive checks, and can use an LLM to generate context-aware payloads. Its `hunt` mode plans which checks a surface deserves, **validates** findings to cut false positives, and infers how issues chain into something worse.
+Panoptes covers REST, GraphQL, and WebSocket surfaces, running a plugin suite of non-destructive checks and using an LLM to generate context-aware payloads. Its `hunt` mode plans which checks a surface deserves, **validates** findings to cut false positives, and infers how issues chain into something worse.
 
 Built around a hard authorization gate and a strict scope allowlist on every request.
 
